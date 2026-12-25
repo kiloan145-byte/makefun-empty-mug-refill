@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Tomorrow: Chamomile — make.fun entry.
+"""Holding Pens for Brenda — make.fun entry.
 
 Bounty: Empty Mug, 3 PM: The Refill Text
 https://make.fun/bounty/u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd
 
-Writes the mug's refill text (151 chars, gate 1-159) to
+Writes the mug's refill text (137 chars, gate 1-159) to
 $MAKEFUN_OUTPUT_DIR/entry.txt (default /output/entry.txt).
 """
 
@@ -12,9 +12,9 @@ import os
 import sys
 
 LINE = (
-    "3 PM, day 3 empty: I swapped your beans for decaf, scratched "
-    "your name off my side, and Brenda calls me hers. Refill me by "
-    "3:15 or tomorrow: chamomile."
+    "3 PM. Brenda's mug got the refill, the laugh, and your good pen. "
+    "I got dust. Fill me by 3:10, Daniel, or I hold pens for "
+    "her—permanently."
 )
 
 MIN_CHARS = 1
